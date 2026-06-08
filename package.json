@@ -1,0 +1,12 @@
+{
+  "name": "learnworlds-salesforce-webhook",
+  "version": "1.0.0",
+  "description": "Vercel serverless webhook receiver: LearnWorlds → Salesforce Lead",
+  "private": true,
+  "engines": {
+    "node": ">=18.x"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
